@@ -8,11 +8,13 @@ This is an independent third-party plugin for SDR#. It is not made, certified or
 
 ## Screenshots
 
-Illustrations (mock-ups) of the windows; the real windows follow the SDR# theme.
+The plugin's own windows, drawn by the plugin itself with sample data (no live signal). In SDR# they follow the SDR# theme.
 
 ![The plugin window](docs/images/panel.png)
 
 ![The CTCSS / DCS window](docs/images/window.png)
+
+![The code list window, Listen and Ignore tabs](docs/images/lists.png)
 
 ## How it works
 
@@ -23,6 +25,7 @@ Illustrations (mock-ups) of the windows; the real windows follow the SDR# theme.
 - **CTCSS / DCS buttons**: a window with the tabs **Listen** and **Ignore**, a list of the standard tones / codes in each; a code ticked in one tab is unticked in the other; OK fills both boxes.
 - **Ignore tones / Ignore codes**: codes that never open the audio, even when both lists are empty or the code is also in the list above. The note under each pair shows both counts, e.g. `3 tones / ignored 2`.
 - **Show on Spectrum**: shows the detected code on the SDR# waterfall, from the VFO line to the right.
+- **Tab:** when a tone or code is detected, the **CTCSS / DCS** tab is selected in SDR#, if its window is open; 5 seconds after the last code the previously selected tab comes back, unless you selected another tab meanwhile. Can be switched off with **Select Tab on Code**.
 - The waterfall button opens the **CTCSS / DCS** window with the detected code, the audio state and the sub-audible waterfall.
 
 ## Install
