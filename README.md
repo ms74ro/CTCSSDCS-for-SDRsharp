@@ -26,6 +26,7 @@ The plugin's own windows, drawn by the plugin itself with sample data (no live s
 - **Ignore tones / Ignore codes**: codes that never open the audio, even when both lists are empty or the code is also in the list above. The note under each pair shows both counts, e.g. `3 tones / ignored 2`.
 - **Show on Spectrum**: shows the detected code on the SDR# waterfall, from the VFO line to the right.
 - **Tab:** when a tone or code is detected, the **CTCSS / DCS** tab is selected in SDR#, if its window is open; 5 seconds after the last code the previously selected tab comes back, unless you selected another tab meanwhile. Can be switched off with **Select Tab on Code**.
+- **Check for Updates**: once a day the plugin asks GitHub whether a newer version exists and shows it next to the version number (click it to open the download page). Nothing is downloaded or installed. Off by default.
 - The waterfall button opens the **CTCSS / DCS** window with the detected code, the audio state and the sub-audible waterfall.
 
 ## Install
