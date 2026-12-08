@@ -2,6 +2,10 @@
 
 Changes since the first public release (1.6.1).
 
+## 1.9.1
+
+- The code shown on the SDR# waterfall is smaller, its border is thinner, and it starts just to the right of the signal line instead of covering the signal.
+
 ## 1.9.0
 
 - A small button after each of the four boxes (**T** for tones, **C** for codes) opens the list window on the tab of that box: **Listen** for CTCSS Tones / DCS Codes, **Ignore** for Ignore tones / Ignore codes. The boxes keep their size.
