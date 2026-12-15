@@ -2,6 +2,10 @@
 
 Changes since the first public release (1.6.1).
 
+## 1.9.2
+
+- The plugin saves its settings in `SDRSharp.config` under new names (`plugin.ms74ro.ctcssdcs.*`). Your existing settings are taken over automatically.
+
 ## 1.9.1
 
 - The code shown on the SDR# waterfall is smaller, its border is thinner, and it starts just to the right of the signal line instead of covering the signal.
